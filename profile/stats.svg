@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Koyo MUNECHIKA&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3581, Total PRs: 305, Total PRs Merged: 266, Merged PRs Percentage: 87.21, Total PRs Reviewed: 46, Total Issues: 121, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
+        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3593, Total PRs: 305, Total PRs Merged: 267, Merged PRs Percentage: 87.54, Total PRs Reviewed: 46, Total Issues: 121, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 78.68991623355696;
+        stroke-dashoffset: 78.66092264484783;
       }
     }
   
@@ -203,7 +203,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >266</text>
+      >267</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >87.21 %</text>
+      >87.54 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
