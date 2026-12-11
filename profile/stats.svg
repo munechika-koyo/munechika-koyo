@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Koyo MUNECHIKA&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3618, Total PRs: 309, Total PRs Merged: 271, Merged PRs Percentage: 87.70, Total PRs Reviewed: 47, Total Issues: 122, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
+        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3619, Total PRs: 309, Total PRs Merged: 271, Merged PRs Percentage: 87.70, Total PRs Reviewed: 48, Total Issues: 122, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 78.53187987472717;
+        stroke-dashoffset: 78.52951541442745;
       }
     }
   
@@ -233,7 +233,7 @@
         x="224.01"
         y="12.5"
         data-testid="reviews"
-      >47</text>
+      >48</text>
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
