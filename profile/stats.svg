@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Koyo MUNECHIKA&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3619, Total PRs: 309, Total PRs Merged: 271, Merged PRs Percentage: 87.70, Total PRs Reviewed: 48, Total Issues: 122, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
+        <desc id="descId">Total Stars Earned: 17, Total Commits  : 3625, Total PRs: 311, Total PRs Merged: 273, Merged PRs Percentage: 87.78, Total PRs Reviewed: 48, Total Issues: 123, Total Discussions Started: 1, Total Discussions Answered: 0, Contributed to (last year): 38</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 78.52951541442745;
+        stroke-dashoffset: 78.47221950483332;
       }
     }
   
@@ -188,7 +188,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >309</text>
+      >311</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -203,7 +203,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged"
-      >271</text>
+      >273</text>
     </g>
   </g><g transform="translate(0, 100)">
     <g class="stagger" style="animation-delay: 1050ms" transform="translate(25, 0)">
@@ -218,7 +218,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_merged_percentage"
-      >87.70 %</text>
+      >87.78 %</text>
     </g>
   </g><g transform="translate(0, 125)">
     <g class="stagger" style="animation-delay: 1200ms" transform="translate(25, 0)">
@@ -248,7 +248,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues"
-      >122</text>
+      >123</text>
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
